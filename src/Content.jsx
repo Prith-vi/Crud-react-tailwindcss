@@ -13,11 +13,10 @@ function handleChange(event) {
 }
 
 function handleSave() {
-  if (!editData.name.trim()) 
-  return onUpdate(editData)
+  if (!editData.name.trim()) return
+  onUpdate(editData)
   setIsEditing(false)
 }
-
 function handleCancel() {
   setEditData({...contact})
   setIsEditing(false)
